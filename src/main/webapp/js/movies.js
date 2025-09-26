@@ -1,0 +1,13 @@
+// Dummy movie data
+const movies = [
+    { id: 1, name: "The Dark Knight", genre: "action", year: 2008, rating: 9.0, description: "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice." },
+    { id: 2, name: "Inception", genre: "action", year: 2010, rating: 8.8, description: "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O." },
+    { id: 3, name: "Pulp Fiction", genre: "drama", year: 1994, rating: 8.9, description: "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption." },
+    { id: 4, name: "The Shawshank Redemption", genre: "drama", year: 1994, rating: 9.3, description: "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency." },
+    { id: 5, name: "The Godfather", genre: "drama", year: 1972, rating: 9.2, description: "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son." },
+    { id: 6, name: "Fight Club", genre: "drama", year: 1999, rating: 8.8, description: "An insomniac office worker and a devil-may-care soapmaker form an underground fight club that evolves into something much, much more." },
+    { id: 7, name: "The Matrix", genre: "action", year: 1999, rating: 8.7, description: "A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers." },
+    { id: 8, name: "Goodfellas", genre: "drama", year: 1990, rating: 8.7, description: "The story of Henry Hill and his life in the mob, covering his relationship with his wife Karen Hill and his mob partners Jimmy Conway and Tommy DeVito." },
+    { id: 9, name: "The Hangover", genre: "comedy", year: 2009, rating: 7.7, description: "Three buddies wake up from a bachelor party in Las Vegas, with no memory of the previous night and the bachelor missing. They make their way around the city in order to find their friend before his wedding." },
+    { id: 10, name: "Superbad", genre: "comedy", year: 2007, rating: 7.6, description: "Two co-dependent high school seniors are forced to deal with separation anxiety after their plan to stage a booze-soaked party goes awry." }
+];

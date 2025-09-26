@@ -1,2 +1,10 @@
-package com.example.secrud.models;public class OrderStatus {
+package com.example.secrud.models;
+
+public enum OrderStatus {
+    PENDING,
+    CONFIRMED,
+    PREPARING,
+    OUT_FOR_DELIVERY,
+    DELIVERED,
+    CANCELLED
 }
